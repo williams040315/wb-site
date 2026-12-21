@@ -1,0 +1,1810 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>RPC — Rhéophysique & Physico-Chimie</title>
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!-- BOOTSTRAP 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+  <!-- BOOTSTRAP ICONS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+
+  <!-- CSS RPC -->
+  <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="top-header">
+  <div class="container-fluid px-4 px-lg-5">
+    <div class="header-main">
+
+      <div class="header-brand">
+
+        <a href="https://msc.u-paris.fr/"
+           target="_blank" rel="noopener">
+          <img src="images/logo-msc.png"
+               alt="MSC" class="msc-logo">
+        </a>
+
+        <a href="#accueil">
+          <img src="images/favicon.png"
+               alt="RPC" class="rpc-logo">
+        </a>
+
+        <div class="brand-divider"></div>
+
+        <div class="brand-title">
+          <strong data-i18n="headerTitle">
+            Rhéophysique &amp; Physico-Chimie
+          </strong>
+
+          <span class="institutional-subtitle"
+                data-i18n="headerInstitution">
+            CNRS Ingénierie · Université Paris Cité
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</header>
+
+
+<!-- =====================================================
+     NAVIGATION BOOTSTRAP
+===================================================== -->
+
+<nav class="navbar navbar-expand-xl nav-bar sticky-top">
+
+  <div class="container-fluid px-3 px-lg-5">
+
+    <button class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#rpcNavigation"
+            aria-controls="rpcNavigation"
+            aria-expanded="false"
+            aria-label="Ouvrir le menu">
+
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="rpcNavigation">
+
+      <ul class="navbar-nav nav me-auto">
+
+        <li class="nav-item">
+          <a class="nav-link active"
+             href="#accueil"
+             data-i18n="navHome">Accueil</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link"
+             href="#presentation"
+             data-i18n="navPresentation">Présentation</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link"
+             href="#expertises"
+             data-i18n="navExpertise">Expertises</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link"
+             href="#instruments"
+             data-i18n="navInstruments">Instruments</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link"
+             href="#outils"
+             data-i18n="navTools">Outils</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link"
+             href="#actualites"
+             data-i18n="navNews">Actualités</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link"
+             href="#formation"
+             data-i18n="navTraining">Formation</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link"
+             href="#contact"
+             data-i18n="navContact">Contact</a>
+        </li>
+
+      </ul>
+
+      <div class="language d-flex align-items-center gap-2 ms-xl-3">
+
+        <button class="active"
+                type="button"
+                data-lang="fr"
+                aria-label="Français">
+          <img src="images/fr.webp" alt="Français">
+        </button>
+
+        <button type="button"
+                data-lang="en"
+                aria-label="English">
+          <img src="images/en.webp" alt="English">
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+</nav>
+
+
+<main>
+
+<!-- =====================================================
+     ACCUEIL
+===================================================== -->
+
+<section class="hero" id="accueil">
+
+  <div class="container hero-content">
+
+    <!--<div class="hero-tag" data-i18n="heroTag">
+      Plateforme Rhéophysique &amp; Physico-Chimie
+    </div>-->
+    <!--<div class="eyebrow" data-i18n="heroEyebrow">
+      Matière &amp; systèmes complexes
+    </div>-->
+
+    <h1 data-i18n="heroTitle">
+      Explorer la matière. Comprendre ses comportements.
+    </h1>
+
+    <p class="lead" data-i18n="heroText">
+      La plateforme développe des dispositifs expérimentaux et des
+      approches instrumentales au service de la recherche sur les
+      matériaux et les systèmes complexes.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#instruments"
+         class="btn btn-primary"
+         data-i18n="heroButton1">
+        Découvrir les instruments
+      </a>
+
+      <a href="#expertises"
+         class="btn btn-outline"
+         data-i18n="heroButton2">
+        Nos expertises
+      </a>
+    </div>
+
+  </div>
+
+  <div class="hero-reference">MSC / UMR 7057</div>
+
+</section>
+
+
+<!-- =====================================================
+     PRESENTATION
+===================================================== -->
+
+<section id="presentation">
+  <div class="container">
+
+    <div class="row align-items-center g-4">
+
+      <div class="col-lg-7">
+
+        <div class="eyebrow" data-i18n="aboutEyebrow">
+          La plateforme
+        </div>
+
+        <h2 data-i18n="aboutTitle">
+          Une approche expérimentale au cœur de la recherche
+        </h2>
+
+        <p class="lead" data-i18n="aboutText">
+          La plateforme accompagne les projets scientifiques par le
+          développement de méthodes de caractérisation, de dispositifs
+          instrumentaux et de montages expérimentaux adaptés aux
+          problématiques des équipes de recherche.
+        </p>
+
+      </div>
+
+      <div class="col-lg-5">
+
+        <div class="info-panel h-100">
+
+          <div class="eyebrow" data-i18n="missionEyebrow">
+            Notre approche
+          </div>
+
+          <h3 data-i18n="missionTitle">
+            De la problématique au dispositif
+          </h3>
+
+          <p class="muted" data-i18n="missionText">
+            Analyse du besoin scientifique, développement instrumental,
+            acquisition et traitement des données : une démarche intégrée
+            pour concevoir et faire évoluer les moyens expérimentaux.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =====================================================
+     EXPERTISES
+===================================================== -->
+
+<section id="expertises">
+  <div class="container">
+
+    <div class="section-heading">
+
+      <div>
+        <div class="eyebrow" data-i18n="expertiseEyebrow">
+          Savoir-faire
+        </div>
+
+        <h2 data-i18n="expertiseTitle">
+          Nos expertises
+        </h2>
+      </div>
+
+      <p data-i18n="expertiseIntro">
+        Des compétences complémentaires pour répondre aux enjeux
+        de l'expérimentation scientifique.
+      </p>
+
+    </div>
+
+    <div class="horizontal-row" id="expertiseGrid"></div>
+
+  </div>
+</section>
+
+
+<!-- =====================================================
+     INSTRUMENTS
+===================================================== -->
+
+<section id="instruments">
+  <div class="container">
+
+    <div class="section-heading">
+
+      <div class="eyebrow"
+          data-news-fr="Équipements"
+          data-news-en="Equipment">
+        Équipements
+      </div>
+
+      <h2 data-news-fr="Instruments &amp; dispositifs"
+          data-news-en="Instruments &amp; devices">
+        Instruments &amp; dispositifs
+      </h2>
+
+      <p class="lead"
+        data-news-fr="Découvrez les équipements développés ou mobilisés dans le cadre des activités expérimentales."
+        data-news-en="Discover the equipment developed or used in experimental activities.">
+        Découvrez les équipements développés ou mobilisés dans le cadre des activités expérimentales.
+      </p>
+
+    </div>
+    <div class="horizontal-row" id="instrumentGrid"></div>
+
+  </div>
+</section>
+
+
+<!-- =====================================================
+     OUTILS
+===================================================== -->
+
+<section id="outils">
+  <div class="container">
+
+    <div class="section-heading">
+
+      <div>
+        <div class="eyebrow" data-i18n="toolsEyebrow">
+          Développement numérique
+        </div>
+
+        <h2 data-i18n="toolsTitle">
+          Outils &amp; développements
+        </h2>
+      </div>
+
+      <p data-i18n="toolsIntro">
+        Des outils logiciels et des solutions numériques conçus
+        pour accompagner les expérimentations et exploiter les données.
+      </p>
+
+    </div>
+
+    <div class="horizontal-row" id="toolsGrid"></div>
+
+  </div>
+</section>
+
+
+<!-- =====================================================
+     ACTUALITES
+===================================================== -->
+
+<section id="actualites">
+  <div class="container">
+
+    <div class="eyebrow"
+         data-news-fr="Exploration, Transmission, Valorisation"
+         data-news-en="Exploration, Knowledge Transfer, Valorisation">
+      Exploration, Transmission, Valorisation
+    </div>
+
+    <h2 data-news-fr="Actualités scientifiques"
+        data-news-en="Scientific news">
+      Actualités scientifiques
+    </h2>
+
+    <p class="lead"
+       data-news-fr="Retrouvez les actualités de la plateforme, ses projets scientifiques, ses développements instrumentaux et ses collaborations."
+       data-news-en="Discover the platform's latest news, scientific projects, instrumentation developments and collaborations.">
+      Retrouvez les actualités de la plateforme, ses projets scientifiques,
+      ses développements instrumentaux et ses collaborations.
+    </p>
+
+    <div class="filters" id="mscNewsFilters">
+
+      <button class="filter-btn active"
+              data-filter="all"
+              data-news-fr="Tout"
+              data-news-en="All">Tout</button>
+
+      <button class="filter-btn"
+              data-filter="recherche"
+              data-news-fr="Recherche"
+              data-news-en="Research">Recherche</button>
+
+      <button class="filter-btn"
+              data-filter="valorisation"
+              data-news-fr="Valorisation"
+              data-news-en="Technology transfer">Valorisation</button>
+
+      <button class="filter-btn"
+              data-filter="formation"
+              data-news-fr="Formation"
+              data-news-en="Training">Formation</button>
+
+      <button class="filter-btn"
+              data-filter="stage"
+              data-news-fr="Stages"
+              data-news-en="Internships">Stages</button>
+
+    </div>
+
+    <div id="mscNewsStatus"
+         class="news-status"
+         aria-live="polite">
+      Chargement des actualités du MSC...
+    </div>
+
+    <div class="horizontal-row" id="mscNewsGrid"></div>
+
+    <div class="news-more">
+
+      <a class="btn btn-outline"
+         href="https://msc.u-paris.fr/toute-lactualite/"
+         target="_blank"
+         rel="noopener"
+         data-news-fr="Toutes les actualités du MSC →"
+         data-news-en="All MSC news →">
+        Toutes les actualités du MSC →
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =====================================================
+     FORMATION
+===================================================== -->
+
+<section id="formation">
+  <div class="container">
+
+    <div class="eyebrow" data-i18n="trainingEyebrow">
+      Transmission &amp; accompagnement
+    </div>
+
+    <h2 data-i18n="trainingTitle">Formation</h2>
+
+    <p class="lead" data-i18n="trainingIntro">
+      La plateforme contribue à la transmission des savoir-faire
+      et à l'accompagnement des utilisateurs dans leurs démarches
+      expérimentales.
+    </p>
+
+    <div class="horizontal-row" id="trainingGrid"></div>
+
+  </div>
+</section>
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section id="contact">
+  <div class="container">
+
+    <div class="row g-5 align-items-start">
+
+      <div class="col-lg-6">
+
+        <div class="eyebrow" data-i18n="contactEyebrow">
+          Échanger avec la plateforme
+        </div>
+
+        <h2 data-i18n="contactTitle">
+          Un projet expérimental ?
+        </h2>
+
+        <p class="lead" data-i18n="contactText">
+          Vous souhaitez discuter d'un besoin instrumental,
+          d'une caractérisation ou d'un développement expérimental ?
+          Contactez la plateforme.
+        </p>
+
+        <div class="contact-details">
+
+          <div class="contact-item">
+            <small data-i18n="contactLab">Laboratoire</small>
+            <strong>Matière et Systèmes Complexes — MSC</strong>
+          </div>
+
+          <div class="contact-item">
+            <small data-i18n="contactUnit">Unité</small>
+            <strong>UMR 7057 — CNRS / Université Paris Cité</strong>
+          </div>
+
+          <div class="contact-item">
+            <small data-i18n="contactPlatform">Plateforme</small>
+            <strong>Rhéophysique et Physico-Chimie</strong>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="col-lg-6">
+
+        <form class="contact-form"
+              onsubmit="sendContact(event)">
+
+          <div class="mb-3">
+            <input type="text"
+                   class="form-control"
+                   required
+                   placeholder="Nom / Name"
+                   data-i18n-placeholder="formName">
+          </div>
+
+          <div class="mb-3">
+            <input type="email"
+                   class="form-control"
+                   required
+                   placeholder="Adresse e-mail"
+                   data-i18n-placeholder="formEmail">
+          </div>
+
+          <div class="mb-3">
+            <input type="text"
+                   class="form-control"
+                   placeholder="Objet de votre demande"
+                   data-i18n-placeholder="formSubject">
+          </div>
+
+          <div class="mb-3">
+            <textarea class="form-control"
+                      rows="5"
+                      required
+                      placeholder="Votre message..."
+                      data-i18n-placeholder="formMessage"></textarea>
+          </div>
+
+          <button class="btn btn-primary"
+                  type="submit"
+                  data-i18n="formSend">
+            Envoyer le message
+          </button>
+
+          <small class="muted d-block mt-3"
+                 data-i18n="formNote">
+            Formulaire de démonstration : aucun message n'est envoyé automatiquement.
+          </small>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+
+<footer class="site-footer">
+
+  <!-- Institutions -->
+  <div class="footer-institutions">
+    <img src="images/logo-cnrs-ingenierie.png"
+         alt="CNRS Ingénierie">
+
+    <img src="images/logo-upcite.png"
+         alt="Université Paris Cité">
+  </div>
+
+  <!-- Partenaires -->
+  <div class="footer-partners">
+
+    <img src="images/logo-partenaire-1.jpg"
+         alt="Partenaire 1">
+
+    <img src="images/logo-partenaire-2.png"
+         alt="Partenaire 2">
+
+    <img src="images/logo-partenaire-3.png"
+         alt="Partenaire 3">
+
+  </div>
+
+  <!-- Crédits -->
+  <div class="footer-bottom">
+    <span data-i18n="footerCredits">
+      Développement : Alain Ponton &amp; Williams Brett
+    </span>
+  </div>
+
+</footer>
+
+</main>
+
+
+<!-- =====================================================
+     MODALE DETAIL
+===================================================== -->
+
+<div class="detail-modal"
+     id="detailModal"
+     aria-hidden="true">
+
+  <div class="detail-overlay" data-close-modal></div>
+
+  <div class="detail-box"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="detailTitle">
+
+    <button class="detail-close"
+            type="button"
+            aria-label="Fermer"
+            data-close-modal>
+      &times;
+    </button>
+
+    <div class="detail-image" id="detailImageContainer">
+      <img id="detailImage" src="" alt="">
+    </div>
+
+    <div class="detail-content">
+
+      <div class="detail-top">
+        <div class="eyebrow" id="detailCategory"></div>
+        <div class="detail-language" id="detailLanguage">FR</div>
+      </div>
+
+      <h2 id="detailTitle"></h2>
+
+      <p class="detail-intro" id="detailIntro"></p>
+
+      <div class="detail-divider"></div>
+
+      <h3 id="detailDescriptionHeading">Description</h3>
+      <p class="detail-description" id="detailDescription"></p>
+
+        <div class="detail-columns training-detail-columns">
+
+          <div class="detail-column">
+            <h4 id="detailFeaturesHeading">Caractéristiques</h4>
+            <ul id="detailFeatures"></ul>
+          </div>
+
+          <div class="detail-column">
+            <h4 id="detailApplicationsHeading">Applications</h4>
+            <ul id="detailApplications"></ul>
+          </div>
+
+        </div>
+      <p class="detail-note" id="detailNote"></p>
+      <a id="detailExternalLink"
+        class="btn btn-primary detail-external-link"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+        style="display:none;">
+        Consulter la formation CNRS →
+      </a>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- =====================================================
+     SCRIPTS
+===================================================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+"use strict";
+
+/* =====================================================
+   DONNEES ET ETAT
+===================================================== */
+
+let content = {};
+let currentLanguage = "fr";
+let activeDetail = null;
+
+const modal = document.getElementById("detailModal");
+
+
+/* =====================================================
+   TRADUCTIONS
+===================================================== */
+
+const translations = {
+
+  fr: {
+    headerTitle: "Plateforme Rhéophysique & Physico-Chimie",
+    headerInstitution: "CNRS Ingénierie · Université Paris Cité",
+
+    navHome: "Accueil",
+    navPresentation: "Présentation",
+    navExpertise: "Expertises",
+    navInstruments: "Instruments",
+    navTools: "Outils",
+    navNews: "Actualités",
+    navTraining: "Formation",
+    navContact: "Contact",
+
+    heroTag: "Plateforme Rhéophysique & Physico-Chimie",
+    heroEyebrow: "Matière & systèmes complexes",
+    heroTitle: "Explorer la matière.<br>Comprendre ses comportements.",
+    heroText: "La plateforme Rhéophysique et Physico-Chimie développe des dispositifs expérimentaux et des approches instrumentales au service de la recherche sur les matériaux et les systèmes complexes.",
+    heroButton1: "Découvrir les instruments",
+    heroButton2: "Nos expertises",
+
+    aboutEyebrow: "La plateforme",
+    aboutTitle: "Une approche expérimentale au cœur de la recherche",
+    aboutText: "La plateforme accompagne les projets scientifiques par le développement de méthodes de caractérisation, de dispositifs instrumentaux et de montages expérimentaux adaptés aux problématiques des équipes de recherche.",
+
+    missionEyebrow: "Notre approche",
+    missionTitle: "De la problématique au dispositif",
+    missionText: "Analyse du besoin scientifique, développement instrumental, acquisition et traitement des données : une démarche intégrée pour concevoir et faire évoluer les moyens expérimentaux.",
+
+    expertiseEyebrow: "Savoir-faire",
+    expertiseTitle: "Nos expertises",
+    expertiseIntro: "Des compétences complémentaires pour répondre aux enjeux de l'expérimentation scientifique.",
+
+    instrumentsEyebrow: "Équipements",
+    instrumentsTitle: "Instruments & dispositifs",
+    instrumentsIntro: "Découvrez les équipements développés ou mobilisés dans le cadre des activités expérimentales.",
+
+    toolsEyebrow: "Développement numérique",
+    toolsTitle: "Outils & développements",
+    toolsIntro: "Des outils logiciels et des solutions numériques conçus pour accompagner les expérimentations et exploiter les données.",
+
+    trainingEyebrow: "Transmission & accompagnement",
+    trainingTitle: "Formation",
+    trainingIntro: "La plateforme contribue à la transmission des savoir-faire et à l'accompagnement des utilisateurs dans leurs démarches expérimentales.",
+
+    contactEyebrow: "Échanger avec la plateforme",
+    contactTitle: "Un projet expérimental ?",
+    contactText: "Vous souhaitez discuter d'un besoin instrumental, d'une caractérisation ou d'un développement expérimental ? Contactez la plateforme.",
+
+    contactLab: "Laboratoire",
+    contactUnit: "Unité",
+    contactPlatform: "Plateforme",
+
+    formName: "Nom / Name",
+    formEmail: "Adresse e-mail",
+    formSubject: "Objet de votre demande",
+    formMessage: "Votre message...",
+    formSend: "Envoyer le message",
+    formNote: "Formulaire de démonstration : aucun message n'est envoyé automatiquement.",
+    formAlert: "Le formulaire est actuellement une démonstration. Configurez une adresse de contact pour recevoir les messages.",
+
+    discover: "Découvrir →",
+    modalDescription: "Description",
+    modalFeatures: "Caractéristiques",
+    modalApplications: "Applications",
+    empty: "Contenu à venir.",
+
+    footerCredits: "Développement : Alain Ponton & Williams Brett",
+    externalLink: "Consulter la formation CNRS →",
+    trainingDescription: "Présentation de la formation",
+    trainingObjectives: "Contenu pédagogique",
+    trainingAudience: "Public et applications"
+  },
+
+  en: {
+    headerTitle: "Rheophysics & Physical Chemistry Platform",
+    headerInstitution: "CNRS Engineering · Université Paris Cité",
+
+    navHome: "Home",
+    navPresentation: "About",
+    navExpertise: "Expertise",
+    navInstruments: "Instruments",
+    navTools: "Tools",
+    navNews: "News",
+    navTraining: "Training",
+    navContact: "Contact",
+
+    heroTag: "Rheophysics & Physical Chemistry platform",
+    heroEyebrow: "Matter & complex systems",
+    heroTitle: "Exploring matter.<br>Understanding its behaviour.",
+    heroText: "The Rheophysics and Physical Chemistry platform develops experimental devices and instrumental approaches to support research on materials and complex systems.",
+    heroButton1: "Discover our instruments",
+    heroButton2: "Our expertise",
+
+    aboutEyebrow: "The platform",
+    aboutTitle: "Experimental approaches at the heart of research",
+    aboutText: "The platform supports scientific projects through the development of characterisation methods, instrumentation and experimental setups tailored to research teams' needs.",
+
+    missionEyebrow: "Our approach",
+    missionTitle: "From scientific question to experimental device",
+    missionText: "Scientific requirements, instrumental development, data acquisition and processing: an integrated approach to designing and improving experimental facilities.",
+
+    expertiseEyebrow: "Know-how",
+    expertiseTitle: "Our expertise",
+    expertiseIntro: "Complementary skills addressing the challenges of scientific experimentation.",
+
+    instrumentsEyebrow: "Equipment",
+    instrumentsTitle: "Instruments & experimental devices",
+    instrumentsIntro: "Discover the equipment developed or used within the platform's experimental activities.",
+
+    toolsEyebrow: "Digital development",
+    toolsTitle: "Tools & development",
+    toolsIntro: "Software tools and digital solutions designed to support experiments and data analysis.",
+
+    trainingEyebrow: "Knowledge sharing & support",
+    trainingTitle: "Training",
+    trainingIntro: "The platform contributes to knowledge transfer and supports users in their experimental work.",
+
+    contactEyebrow: "Get in touch",
+    contactTitle: "Have an experimental project?",
+    contactText: "Would you like to discuss an instrumentation requirement, a characterisation method or an experimental development? Contact the platform.",
+
+    contactLab: "Laboratory",
+    contactUnit: "Research unit",
+    contactPlatform: "Platform",
+
+    formName: "Name",
+    formEmail: "Email address",
+    formSubject: "Subject",
+    formMessage: "Your message...",
+    formSend: "Send message",
+    formNote: "Demonstration form: messages are not sent automatically.",
+    formAlert: "This form is currently a demonstration. Configure a contact address to receive messages.",
+
+    discover: "Discover →",
+    modalDescription: "Description",
+    modalFeatures: "Specifications",
+    modalApplications: "Applications",
+    empty: "Content coming soon.",
+
+    footerCredits: "Developed by Alain Ponton & Williams Brett",
+    externalLink: "View CNRS training course →",
+    trainingDescription: "Course overview",
+    trainingObjectives: "Course content",
+    trainingAudience: "Target audience and applications"
+  }
+
+};
+
+
+/* =====================================================
+   UTILITAIRES
+===================================================== */
+
+function textOf(value) {
+  if (value === null || value === undefined) return "";
+
+  if (typeof value === "object" && !Array.isArray(value)) {
+    return value[currentLanguage] ?? value.fr ?? value.en ?? "";
+  }
+
+  return value;
+}
+
+function getArray(value) {
+  const result = textOf(value);
+  return Array.isArray(result) ? result : [];
+}
+
+
+/* =====================================================
+   CREATION DES CARTES
+===================================================== */
+
+function createCard(item, index, type) {
+
+  const button = document.createElement("button");
+
+  button.type = "button";
+  button.className = "horizontal-card";
+  button.dataset.detailType = type;
+  button.dataset.detailId = item.id;
+
+if (type === "instrument" || type === "training") {
+
+if (type === "instrument") {
+      button.classList.add("instrument-card");
+    } else {
+      button.classList.add("training-card");
+    }
+
+    const imageWrap = document.createElement("div");
+    imageWrap.className = "card-image";
+
+    const img = document.createElement("img");
+    img.alt = textOf(item.title);
+    img.loading = "lazy";
+
+    const placeholder = document.createElement("div");
+    placeholder.className = "card-image-placeholder";
+
+    const placeholderTitle = document.createElement("strong");
+    placeholderTitle.textContent = "RPC";
+
+    const placeholderText = document.createElement("span");
+    placeholderText.textContent = currentLanguage === "en"
+      ? "Image coming soon"
+      : "Image à ajouter";
+
+    placeholder.append(placeholderTitle, placeholderText);
+
+    if (item.image) {
+      img.src = item.image;
+      placeholder.style.display = "none";
+
+      img.onerror = () => {
+        img.style.display = "none";
+        placeholder.style.display = "flex";
+      };
+    } else {
+      img.style.display = "none";
+    }
+
+    imageWrap.append(img, placeholder);
+    button.appendChild(imageWrap);
+  }
+  const body = document.createElement("div");
+  body.className =
+  (type === "instrument" || type === "training")
+    ? "card-body"
+    : "";
+
+  const number = document.createElement("div");
+  number.className = "card-number";
+  number.textContent = item.number || String(index + 1).padStart(2, "0") + " /";
+
+  const category = document.createElement("div");
+  category.className = "card-category";
+  category.textContent = textOf(item.category);
+
+  const title = document.createElement("h3");
+  title.textContent = textOf(item.title);
+
+  const description = document.createElement("p");
+  description.textContent = textOf(item.short);
+
+  const link = document.createElement("span");
+  link.className = "card-link";
+  link.textContent = translations[currentLanguage].discover;
+
+  body.append(number, category, title, description, link);
+  button.appendChild(body);
+
+  return button;
+}
+
+
+/* =====================================================
+   AFFICHAGE DES CARTES
+===================================================== */
+
+function renderCards() {
+
+  const targets = [
+    ["expertiseGrid", "expertises", "expertise"],
+    ["instrumentGrid", "instruments", "instrument"],
+    ["toolsGrid", "tools", "tool"],
+    ["trainingGrid", "training", "training"]
+  ];
+
+  targets.forEach(([elementId, dataKey, type]) => {
+
+    const container = document.getElementById(elementId);
+    if (!container) return;
+
+    container.innerHTML = "";
+
+    const items = Array.isArray(content[dataKey]) ? content[dataKey] : [];
+
+    items.forEach((item, index) => {
+      container.appendChild(createCard(item, index, type));
+    });
+
+    if (items.length === 0) {
+      const empty = document.createElement("p");
+      empty.className = "muted";
+      empty.textContent = translations[currentLanguage].empty;
+      container.appendChild(empty);
+    }
+
+  });
+}
+
+
+/* =====================================================
+   RECHERCHE D'UN ELEMENT
+===================================================== */
+
+function findDetail(type, id) {
+
+  const dataKey = {
+    expertise: "expertises",
+    instrument: "instruments",
+    tool: "tools",
+    training: "training"
+  }[type];
+
+  if (!dataKey || !Array.isArray(content[dataKey])) return null;
+
+  return content[dataKey].find(item => String(item.id) === String(id));
+}
+
+
+/* =====================================================
+   MODALE
+===================================================== */
+
+function fillList(element, items) {
+
+  element.innerHTML = "";
+
+  getArray(items).forEach(value => {
+    const li = document.createElement("li");
+    li.textContent = value;
+    element.appendChild(li);
+  });
+
+  element.parentElement.style.display = element.children.length ? "" : "none";
+}
+
+
+function openDetail(type, id) {
+
+  const item = findDetail(type, id);
+  if (!item) return;
+
+  activeDetail = { type, id };
+
+  const isTraining = type === "training";
+
+  const title = textOf(item.title);
+  const image = document.getElementById("detailImage");
+  const imageContainer = document.getElementById("detailImageContainer");
+
+  image.onerror = null;
+
+  if (item.image) {
+
+    imageContainer.style.display = "block";
+    image.style.display = "block";
+    image.src = item.image;
+    image.alt = title;
+
+    image.onerror = () => {
+      imageContainer.style.display = "none";
+    };
+
+  } else {
+
+    imageContainer.style.display = "none";
+    image.removeAttribute("src");
+
+  }
+
+  document.getElementById("detailCategory").textContent =
+    textOf(item.category);
+
+  document.getElementById("detailLanguage").textContent =
+    currentLanguage.toUpperCase();
+
+  document.getElementById("detailTitle").textContent = title;
+  document.getElementById("detailIntro").textContent = textOf(item.short);
+  document.getElementById("detailDescription").textContent =
+    textOf(item.description);
+
+  const descriptionHeading =
+    document.getElementById("detailDescriptionHeading");
+
+  const featuresHeading =
+    document.getElementById("detailFeaturesHeading");
+
+  const applicationsHeading =
+    document.getElementById("detailApplicationsHeading");
+
+  const featuresColumn =
+    document.getElementById("detailFeatures").parentElement;
+
+  const applicationsColumn =
+    document.getElementById("detailApplications").parentElement;
+
+  descriptionHeading.textContent = isTraining
+    ? translations[currentLanguage].trainingDescription
+    : translations[currentLanguage].modalDescription;
+
+  featuresHeading.textContent = isTraining
+    ? translations[currentLanguage].trainingObjectives
+    : translations[currentLanguage].modalFeatures;
+
+  applicationsHeading.textContent = isTraining
+    ? translations[currentLanguage].trainingAudience
+    : translations[currentLanguage].modalApplications;
+
+  fillList(document.getElementById("detailFeatures"), item.features);
+  fillList(document.getElementById("detailApplications"), item.applications);
+
+  // Présentation des colonnes
+  featuresColumn.style.display =
+    getArray(item.features).length ? "" : "none";
+
+  applicationsColumn.style.display =
+    getArray(item.applications).length ? "" : "none";
+
+  // Note complémentaire
+  const note = document.getElementById("detailNote");
+  note.textContent = textOf(item.note);
+  note.style.display = note.textContent ? "block" : "none";
+
+  // Lien vers le catalogue CNRS
+  const externalLink = document.getElementById("detailExternalLink");
+
+  if (isTraining && item.url) {
+
+    externalLink.href = item.url;
+    externalLink.textContent = translations[currentLanguage].externalLink;
+    externalLink.style.display = "inline-flex";
+
+  } else {
+
+    externalLink.style.display = "none";
+    externalLink.removeAttribute("href");
+
+  }
+
+  modal.classList.add("active");
+  modal.setAttribute("aria-hidden", "false");
+  document.body.classList.add("modal-open");
+
+  document.querySelector(".detail-close").focus();
+}
+
+function closeDetail() {
+
+  if (!modal) return;
+
+  modal.classList.remove("active");
+  modal.setAttribute("aria-hidden", "true");
+  document.body.classList.remove("modal-open");
+
+  activeDetail = null;
+}
+
+document.addEventListener("click", event => {
+
+  const card = event.target.closest("[data-detail-type]");
+
+  if (card) {
+    openDetail(card.dataset.detailType, card.dataset.detailId);
+    return;
+  }
+
+  if (event.target.closest("[data-close-modal]")) {
+    closeDetail();
+  }
+
+});
+
+document.addEventListener("keydown", event => {
+
+  if (event.key === "Escape" && modal.classList.contains("active")) {
+    closeDetail();
+  }
+
+});
+
+
+/* =====================================================
+   LANGUES
+===================================================== */
+
+function setLanguage(language) {
+
+  if (!translations[language]) return;
+
+  currentLanguage = language;
+  document.documentElement.lang = language;
+
+  document.querySelectorAll("[data-lang]").forEach(button => {
+    button.classList.toggle("active", button.dataset.lang === language);
+  });
+
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+
+    const key = element.dataset.i18n;
+
+    if (translations[language][key] !== undefined) {
+      element.innerHTML = translations[language][key];
+    }
+
+  });
+
+  document.querySelectorAll("[data-i18n-placeholder]").forEach(element => {
+
+    const key = element.dataset.i18nPlaceholder;
+
+    if (translations[language][key] !== undefined) {
+      element.placeholder = translations[language][key];
+    }
+
+  });
+
+  renderCards();
+
+  if (window.refreshNewsLanguage) {
+    window.refreshNewsLanguage(language);
+  }
+
+  if (window.translateNewsStatic) {
+    window.translateNewsStatic();
+  }
+
+  if (activeDetail) {
+    openDetail(activeDetail.type, activeDetail.id);
+  }
+}
+
+document.querySelectorAll("[data-lang]").forEach(button => {
+  button.addEventListener("click", () => setLanguage(button.dataset.lang));
+});
+
+
+/* =====================================================
+   FERMETURE DU MENU MOBILE APRES NAVIGATION
+===================================================== */
+
+document.querySelectorAll("#rpcNavigation .nav-link").forEach(link => {
+
+  link.addEventListener("click", () => {
+
+    const navigation = document.getElementById("rpcNavigation");
+
+    if (window.innerWidth < 1200 && navigation.classList.contains("show")) {
+
+      bootstrap.Collapse.getOrCreateInstance(navigation).hide();
+
+    }
+
+  });
+
+});
+
+
+/* =====================================================
+   ACTUALITES MSC
+   Recherche Ponton et verification Alain Ponton
+===================================================== */
+
+(() => {
+
+  const API = "https://msc.u-paris.fr/wp-json/wp/v2/posts";
+  const MSC_NEWS = "https://msc.u-paris.fr/toute-lactualite/";
+
+  const grid = document.getElementById("mscNewsGrid");
+  const status = document.getElementById("mscNewsStatus");
+  const filters = document.getElementById("mscNewsFilters");
+
+  if (!grid || !status || !filters) return;
+
+  let currentFilter = "all";
+  let articles = [];
+  let newsLanguage = "fr";
+
+  const labels = {
+
+    fr: {
+      loading: "Chargement des actualités du MSC...",
+      empty: "Aucune actualité mentionnant Alain Ponton n'a été trouvée.",
+      error: "Impossible de récupérer les actualités du MSC.",
+      read: "Lire l'article →",
+      categories: {
+        recherche: "Recherche",
+        valorisation: "Valorisation",
+        formation: "Formation",
+        stage: "Stage"
+      }
+    },
+
+    en: {
+      loading: "Loading MSC news...",
+      empty: "No news mentioning Alain Ponton was found.",
+      error: "Unable to retrieve MSC news.",
+      read: "Read article →",
+      categories: {
+        recherche: "Research",
+        valorisation: "Technology transfer",
+        formation: "Training",
+        stage: "Internship"
+      }
+    }
+
+  };
+
+  function cleanHTML(html) {
+
+    const doc = new DOMParser().parseFromString(html || "", "text/html");
+
+    doc.querySelectorAll("script,style,noscript").forEach(el => el.remove());
+
+    return (doc.body.textContent || "").replace(/\s+/g, " ").trim();
+  }
+
+  function normalizeText(text) {
+
+    return cleanHTML(text)
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^\p{L}\p{N}]+/gu, " ")
+      .trim();
+  }
+
+  function normalizeURL(url) {
+
+    try {
+
+      const parsed = new URL(url);
+
+      return parsed.hostname.toLowerCase() +
+        parsed.pathname.replace(/\/+$/, "").toLowerCase();
+
+    } catch {
+
+      return (url || "")
+        .split("?")[0]
+        .split("#")[0]
+        .replace(/\/+$/, "")
+        .toLowerCase();
+
+    }
+  }
+
+  function getTitle(post) {
+    return cleanHTML(post.title?.rendered || "");
+  }
+
+  function getExcerpt(post) {
+
+    const title = getTitle(post);
+
+    const doc = new DOMParser().parseFromString(
+      post.excerpt?.rendered || "",
+      "text/html"
+    );
+
+    doc.querySelectorAll("a,button,script,style,noscript")
+      .forEach(el => el.remove());
+
+    let excerpt = (doc.body.textContent || "")
+      .replace(/\s+/g, " ")
+      .trim();
+
+    if (title) {
+      excerpt = excerpt.replace(
+        new RegExp(title.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"),
+        ""
+      );
+    }
+
+    return excerpt
+      .replace(/Lire la suite[\s\S]*$/i, "")
+      .replace(/Read more[\s\S]*$/i, "")
+      .replace(/Continue reading[\s\S]*$/i, "")
+      .replace(/\s+/g, " ")
+      .replace(/^[\s:–—-]+|[\s:–—-]+$/g, "")
+      .trim();
+  }
+
+  function getImage(post) {
+
+    const media = post._embedded?.["wp:featuredmedia"]?.[0];
+
+    if (media?.media_details?.sizes) {
+
+      const sizes = media.media_details.sizes;
+      const preferred = sizes.medium_large || sizes.medium || sizes.large;
+
+      if (preferred?.source_url) return preferred.source_url;
+    }
+
+    if (media?.source_url) return media.source_url;
+
+    const doc = new DOMParser().parseFromString(
+      post.content?.rendered || "",
+      "text/html"
+    );
+
+    const img = doc.querySelector("img");
+
+    return img?.getAttribute("src") || img?.getAttribute("data-src") || "";
+  }
+
+  function getCategories(post) {
+
+    const terms = post._embedded?.["wp:term"]?.flat() || [];
+    const names = terms.map(term => (term.name || "").toLowerCase());
+
+    const categories = [];
+
+    if (names.some(n => /recherche|research|scientific/.test(n))) {
+      categories.push("recherche");
+    }
+
+    if (names.some(n => /valorisation|transfer|innovation/.test(n))) {
+      categories.push("valorisation");
+    }
+
+    if (names.some(n => /formation|training/.test(n))) {
+      categories.push("formation");
+    }
+
+    if (names.some(n => /stage|internship|phd|doctorat/.test(n))) {
+      categories.push("stage");
+    }
+
+    return categories.length ? categories : ["recherche"];
+  }
+
+  function removeDuplicates(list) {
+
+    const ids = new Set();
+    const urls = new Set();
+    const titles = new Set();
+
+    return list.filter(article => {
+
+      const id = String(article.id || "");
+      const url = normalizeURL(article.url);
+      const title = normalizeText(article.title);
+
+      if (id && ids.has(id)) return false;
+      if (url && urls.has(url)) return false;
+      if (title && titles.has(title)) return false;
+
+      if (id) ids.add(id);
+      if (url) urls.add(url);
+      if (title) titles.add(title);
+
+      return true;
+    });
+  }
+
+  function formatDate(date) {
+
+    return new Date(date).toLocaleDateString(
+      newsLanguage === "en" ? "en-GB" : "fr-FR",
+      {
+        day: "numeric",
+        month: "long",
+        year: "numeric"
+      }
+    );
+  }
+
+  function render() {
+
+    grid.innerHTML = "";
+
+    const filtered = removeDuplicates(articles).filter(article =>
+      currentFilter === "all" ||
+      article.categories.includes(currentFilter)
+    );
+
+    filtered.forEach(article => {
+
+      const card = document.createElement("article");
+      card.className = "news-card";
+
+      if (article.image) {
+
+        const image = document.createElement("img");
+
+        image.className = "news-image";
+        image.src = article.image;
+        image.alt = article.title;
+        image.loading = "lazy";
+        image.onerror = () => image.remove();
+
+        card.appendChild(image);
+      }
+
+      const cardContent = document.createElement("div");
+      cardContent.className = "news-card-content";
+
+      const meta = document.createElement("div");
+      meta.className = "news-meta";
+
+      const category = document.createElement("span");
+
+      category.textContent = article.categories
+        .map(cat => labels[newsLanguage].categories[cat])
+        .join(" · ");
+
+      const date = document.createElement("span");
+      date.textContent = formatDate(article.date);
+
+      meta.append(category, date);
+
+      const title = document.createElement("h3");
+      title.textContent = article.title;
+
+      const excerpt = document.createElement("p");
+      excerpt.textContent = article.excerpt;
+
+      const link = document.createElement("a");
+      link.href = article.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = labels[newsLanguage].read;
+
+      cardContent.append(meta, title, excerpt, link);
+      card.appendChild(cardContent);
+
+      grid.appendChild(card);
+
+    });
+
+    status.textContent = filtered.length
+      ? ""
+      : labels[newsLanguage].empty;
+
+    status.style.display = filtered.length ? "none" : "block";
+  }
+
+  async function loadNews() {
+
+    status.textContent = labels[newsLanguage].loading;
+    status.style.display = "block";
+
+    try {
+
+      const firstURL =
+        API + "?search=Ponton&per_page=100&page=1&_embed=1";
+
+      const firstResponse = await fetch(firstURL);
+
+      if (!firstResponse.ok) {
+        throw new Error("WordPress API error: " + firstResponse.status);
+      }
+
+      const totalPages = Number(
+        firstResponse.headers.get("X-WP-TotalPages") || 1
+      );
+
+      let posts = await firstResponse.json();
+
+      for (let page = 2; page <= totalPages; page++) {
+
+        const response = await fetch(
+          API + "?search=Ponton&per_page=100&page=" + page + "&_embed=1"
+        );
+
+        if (!response.ok) continue;
+
+        posts = posts.concat(await response.json());
+      }
+
+      posts = [...new Map(posts.map(post => [post.id, post])).values()];
+
+      const matchingPosts = posts.filter(post => {
+
+        const text = [
+          getTitle(post),
+          getExcerpt(post),
+          cleanHTML(post.content?.rendered || "")
+        ].join(" ");
+
+        return /\bAlain\s+Ponton\b/i.test(text);
+      });
+
+      articles = matchingPosts.map(post => ({
+
+        id: post.id,
+        title: getTitle(post),
+        excerpt: getExcerpt(post),
+        date: post.date,
+        url: post.link,
+        image: getImage(post),
+        categories: getCategories(post)
+
+      }));
+
+      articles = removeDuplicates(articles);
+
+      articles.sort((a, b) => new Date(b.date) - new Date(a.date));
+
+      console.log(
+        "Actualités MSC :",
+        posts.length,
+        "publications récupérées ;",
+        articles.length,
+        "articles uniques mentionnant Alain Ponton."
+      );
+
+      render();
+
+    } catch (error) {
+
+      console.error("MSC news:", error);
+
+      status.textContent = labels[newsLanguage].error;
+
+      const link = document.createElement("a");
+
+      link.href = MSC_NEWS;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.textContent = newsLanguage === "en"
+        ? "Visit the MSC website"
+        : "Consulter le site du MSC";
+
+      status.append(" ", link);
+    }
+  }
+
+  filters.addEventListener("click", event => {
+
+    const button = event.target.closest("[data-filter]");
+    if (!button) return;
+
+    currentFilter = button.dataset.filter;
+
+    filters.querySelectorAll(".filter-btn").forEach(item => {
+      item.classList.toggle("active", item === button);
+    });
+
+    render();
+  });
+
+  window.refreshNewsLanguage = function(language) {
+    newsLanguage = language;
+    render();
+  };
+
+  window.translateNewsStatic = function() {
+
+    document.querySelectorAll("[data-news-fr][data-news-en]")
+      .forEach(element => {
+
+        element.textContent = newsLanguage === "en"
+          ? element.dataset.newsEn
+          : element.dataset.newsFr;
+
+      });
+  };
+
+  window.translateNewsStatic();
+  loadNews();
+
+})();
+
+
+/* =====================================================
+   NAVIGATION ACTIVE
+===================================================== */
+
+const sections = document.querySelectorAll("main section[id]");
+const navLinks = document.querySelectorAll(".nav a");
+
+if ("IntersectionObserver" in window) {
+
+  const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+      if (!entry.isIntersecting) return;
+
+      navLinks.forEach(link => {
+
+        link.classList.toggle(
+          "active",
+          link.getAttribute("href") === "#" + entry.target.id
+        );
+
+      });
+
+    });
+
+  }, {
+    rootMargin: "-30% 0px -60% 0px"
+  });
+
+  sections.forEach(section => observer.observe(section));
+}
+
+
+/* =====================================================
+   FORMULAIRE
+===================================================== */
+
+function sendContact(event) {
+
+  event.preventDefault();
+
+  alert(translations[currentLanguage].formAlert);
+}
+
+
+/* =====================================================
+   CHARGEMENT JSON
+===================================================== */
+
+async function initializeSite() {
+
+  const grids = [
+    "expertiseGrid",
+    "instrumentGrid",
+    "toolsGrid",
+    "trainingGrid"
+  ];
+
+  try {
+
+    const url = new URL("./data/content.json", document.baseURI);
+
+    console.log("URL du JSON :", url.href);
+
+    const response = await fetch(url.href, {
+      cache: "no-store"
+    });
+
+    if (!response.ok) {
+      throw new Error("Erreur HTTP " + response.status);
+    }
+
+    const raw = await response.text();
+
+    let data;
+
+    try {
+      data = JSON.parse(raw);
+    } catch (error) {
+      throw new Error("JSON invalide : " + error.message);
+    }
+
+    if (!data || typeof data !== "object" || Array.isArray(data)) {
+      throw new Error("Structure JSON incorrecte.");
+    }
+
+    [
+      "expertises",
+      "instruments",
+      "tools",
+      "training"
+    ].forEach(key => {
+
+      if (data[key] === undefined) {
+        data[key] = [];
+      }
+
+      if (!Array.isArray(data[key])) {
+        throw new Error("La rubrique " + key + " doit être un tableau.");
+      }
+
+    });
+
+    content = data;
+
+    console.log("JSON chargé :", {
+      expertises: content.expertises.length,
+      instruments: content.instruments.length,
+      tools: content.tools.length,
+      training: content.training.length
+    });
+
+    renderCards();
+    setLanguage("fr");
+
+  } catch (error) {
+
+    console.error("Échec du chargement JSON :", error);
+
+    grids.forEach(id => {
+
+      const element = document.getElementById(id);
+
+      if (element) {
+
+        element.textContent =
+          "Impossible de charger les données. " + error.message;
+
+        element.classList.add("text-danger");
+      }
+
+    });
+
+  }
+}
+
+initializeSite();
+
+</script>
+
+</body>
+</html>
