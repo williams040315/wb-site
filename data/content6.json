@@ -1,0 +1,876 @@
+
+{
+  "identity": {
+    "title": {
+      "fr": "Rhéophysique & Physico-Chimie",
+      "en": "Rheophysics & Physical Chemistry"
+    },
+    "subtitle": {
+      "fr": "Plateforme scientifique · MSC / UMR 7057",
+      "en": "Scientific platform · MSC / UMR 7057"
+    },
+    "contactLabel": {
+      "fr": "Un projet ? Échangeons ↗",
+      "en": "Have a project? Let's talk ↗"
+    },
+    "contactHref": "#contact",
+    "tagline": {
+      "fr": "Explorer · Transmettre · Valoriser",
+      "en": "Explore · Share · Transfer"
+    },
+    "footerTitle": {
+      "fr": "Plateforme RPC",
+      "en": "RPC Platform"
+    },
+    "footerSubtitle": {
+      "fr": "Laboratoire MSC · UMR 7057",
+      "en": "MSC Laboratory · UMR 7057"
+    },
+    "copyright": {
+      "fr": "© MSC — UMR 7057 — CNRS / Université Paris Cité",
+      "en": "© MSC — UMR 7057 — CNRS / Université Paris Cité"
+    },
+    "credit": {
+      "fr": "Développement : Alain Ponton & Williams Brett",
+      "en": "Developed by Alain Ponton & Williams Brett"
+    }
+  },
+
+  "logos": {
+    "header": [
+      {
+        "name": {
+          "fr": "CNRS Ingénierie",
+          "en": "CNRS Engineering"
+        },
+        "image": "images/CNRSingenierie_vertical_bleu.png",
+        "url": "https://www.insis.cnrs.fr/",
+        "class": "logo-cnrs"
+      },
+      {
+        "name": {
+          "fr": "Université Paris Cité",
+          "en": "Université Paris Cité"
+        },
+        "image": "images/logo-upcite.png",
+        "url": "https://u-paris.fr/",
+        "class": "logo-upcite"
+      },
+      {
+        "name": {
+          "fr": "Laboratoire MSC",
+          "en": "MSC Laboratory"
+        },
+        "image": "images/logo-msc.png",
+        "url": "https://msc.u-paris.fr/",
+        "class": "logo-msc"
+      },
+      {
+        "name": {
+          "fr": "Plateforme RPC",
+          "en": "RPC Platform"
+        },
+        "image": "images/logo-rpc.png",
+        "url": "#accueil",
+        "class": "logo-rpc"
+      }
+    ],
+
+    "footer": [
+      {
+        "name": {
+          "fr": "CNRS Ingénierie",
+          "en": "CNRS Engineering"
+        },
+        "image": "images/CNRSingenierie_vertical_bleu.png",
+        "url": "https://www.insis.cnrs.fr/"
+      },
+      {
+        "name": {
+          "fr": "Université Paris Cité",
+          "en": "Université Paris Cité"
+        },
+        "image": "images/logo-upcite.png",
+        "url": "https://u-paris.fr/"
+      },
+      {
+        "name": {
+          "fr": "MSC",
+          "en": "MSC"
+        },
+        "image": "images/logo-msc.png",
+        "url": "https://msc.u-paris.fr/"
+      },
+      {
+        "name": {
+          "fr": "RPC",
+          "en": "RPC"
+        },
+        "image": "images/logo-rpc.png",
+        "url": "#accueil"
+      }
+    ],
+
+    "themes": [
+      {
+        "name": {
+          "fr": "Chimie",
+          "en": "Chemistry"
+        },
+        "image": "images/logo-chimie.png",
+        "url": "https://msc.u-paris.fr/"
+      },
+      {
+        "name": {
+          "fr": "Rhéologie",
+          "en": "Rheology"
+        },
+        "image": "images/logo-rheologie.png",
+        "url": "https://msc.u-paris.fr/"
+      },
+      {
+        "name": {
+          "fr": "Matière molle",
+          "en": "Soft matter"
+        },
+        "image": "images/logo-matiere-molle.png",
+        "url": "https://msc.u-paris.fr/"
+      },
+      {
+        "name": {
+          "fr": "Ingénierie",
+          "en": "Engineering"
+        },
+        "image": "images/logo-ingenierie.png",
+        "url": "https://www.insis.cnrs.fr/"
+      },
+      {
+        "name": {
+          "fr": "Outils & mesure",
+          "en": "Tools & measurement"
+        },
+        "image": "images/logo-outils.png",
+        "url": "#outils"
+      },
+      {
+        "name": {
+          "fr": "IA & données",
+          "en": "AI & data"
+        },
+        "image": "images/logo-ia.png",
+        "url": "#outils"
+      }
+    ]
+  },
+
+  "navigation": [
+    {
+      "label": {
+        "fr": "La plateforme",
+        "en": "The platform"
+      },
+      "href": "#plateforme"
+    },
+    {
+      "label": {
+        "fr": "Expertises",
+        "en": "Expertise"
+      },
+      "href": "#expertises"
+    },
+    {
+      "label": {
+        "fr": "Instruments",
+        "en": "Instruments"
+      },
+      "href": "#instruments"
+    },
+    {
+      "label": {
+        "fr": "Outils & IA",
+        "en": "Tools & AI"
+      },
+      "href": "#outils"
+    },
+    {
+      "label": {
+        "fr": "Formation",
+        "en": "Training"
+      },
+      "href": "#formation"
+    },
+    {
+      "label": {
+        "fr": "Actualités",
+        "en": "News"
+      },
+      "href": "#actualites"
+    },
+    {
+      "label": {
+        "fr": "Contact",
+        "en": "Contact"
+      },
+      "href": "#contact"
+    }
+  ],
+
+  "labels": {
+    "domains": {
+      "fr": "Domaines scientifiques & technologiques",
+      "en": "Scientific & technological fields"
+    },
+    "discover": {
+      "fr": "Découvrir",
+      "en": "Discover"
+    },
+    "learnMore": {
+      "fr": "En savoir plus",
+      "en": "Learn more"
+    },
+    "features": {
+      "fr": "Caractéristiques",
+      "en": "Key features"
+    },
+    "uses": {
+      "fr": "Usages et applications",
+      "en": "Uses and applications"
+    },
+    "name": {
+      "fr": "Nom et prénom",
+      "en": "Full name"
+    },
+    "email": {
+      "fr": "Adresse e-mail",
+      "en": "Email address"
+    },
+    "team": {
+      "fr": "Équipe / établissement",
+      "en": "Team / institution"
+    },
+    "subject": {
+      "fr": "Objet de votre demande",
+      "en": "Subject"
+    },
+    "message": {
+      "fr": "Décrivez votre projet ou votre question…",
+      "en": "Describe your project or question…"
+    },
+    "send": {
+      "fr": "Envoyer un message",
+      "en": "Send a message"
+    },
+    "formNotice": {
+      "fr": "Le formulaire est une maquette : il faudra le relier à un service de messagerie avant publication.",
+      "en": "This form is a demo and must be connected to a messaging service before publication."
+    }
+  },
+
+  "sections": {
+    "hero": {
+      "kicker": {
+        "fr": "Recherche · Instrumentation · Expérimentation",
+        "en": "Research · Instrumentation · Experimentation"
+      },
+      "title": {
+        "fr": "Explorer la matière.<br><em>Inventer l’expérience.</em>",
+        "en": "Explore matter.<br><em>Shape the experiment.</em>"
+      },
+      "text": {
+        "fr": "Des compétences scientifiques et techniques pour imaginer, adapter et mettre en œuvre des dispositifs expérimentaux au service de la recherche.",
+        "en": "Scientific and technical expertise to imagine, adapt and implement experimental setups in support of research."
+      },
+      "image": "images/rpc-laboratoire.jpg",
+      "background": "images/rpc-laboratoire.jpg",
+      "backgroundOpacity": 0.16,
+      "imageAlt": {
+        "fr": "Environnement expérimental de la plateforme RPC",
+        "en": "RPC platform experimental environment"
+      },
+      "primaryHref": "#instruments",
+      "primaryLabel": {
+        "fr": "Explorer les instruments",
+        "en": "Explore the instruments"
+      },
+      "secondaryHref": "#plateforme",
+      "secondaryLabel": {
+        "fr": "Découvrir la plateforme",
+        "en": "Discover the platform"
+      },
+      "note": {
+        "fr": "Une ingénierie au plus près des phénomènes",
+        "en": "Engineering close to the phenomena"
+      },
+      "noteSmall": {
+        "fr": "Observer · Mesurer · Comprendre",
+        "en": "Observe · Measure · Understand"
+      }
+    },
+
+    "platform": {
+      "kicker": {
+        "fr": "La plateforme",
+        "en": "The platform"
+      },
+      "title": {
+        "fr": "Faire dialoguer les questions scientifiques et les solutions expérimentales.",
+        "en": "Bringing scientific questions and experimental solutions together."
+      },
+      "intro": {
+        "fr": "Une plateforme transversale au croisement de la physique, de la chimie et de l’ingénierie.",
+        "en": "A cross-disciplinary platform at the intersection of physics, chemistry and engineering."
+      },
+      "image": "images/microbilles.jpg",
+      "imageAlt": {
+        "fr": "Dispositif expérimental de visualisation",
+        "en": "Experimental imaging setup"
+      },
+      "sideKicker": {
+        "fr": "Une approche intégrée",
+        "en": "An integrated approach"
+      },
+      "sideTitle": {
+        "fr": "De l’idée au dispositif, du protocole à la mesure.",
+        "en": "From idea to setup, from protocol to measurement."
+      },
+      "text1": {
+        "fr": "La plateforme Rhéophysique & Physico-Chimie associe moyens expérimentaux, instrumentation et compétences techniques pour accompagner les projets scientifiques du laboratoire MSC.",
+        "en": "The Rheophysics & Physical Chemistry Platform combines experimental facilities, instrumentation and technical expertise to support scientific projects at the MSC laboratory."
+      },
+      "text2": {
+        "fr": "Elle contribue à la mise en place de protocoles, à l’adaptation des instruments et au développement de solutions originales en réponse aux besoins des équipes.",
+        "en": "It supports the implementation of protocols, instrument adaptation and the development of original solutions in response to research teams’ needs."
+      },
+      "linkHref": "https://msc.u-paris.fr/",
+      "linkLabel": {
+        "fr": "Découvrir le laboratoire MSC",
+        "en": "Discover the MSC laboratory"
+      }
+    },
+
+    "expertise": {
+      "kicker": {
+        "fr": "Domaines & compétences",
+        "en": "Fields & expertise"
+      },
+      "title": {
+        "fr": "Des expertises complémentaires, une même culture expérimentale.",
+        "en": "Complementary expertise, one experimental culture."
+      },
+      "intro": {
+        "fr": "Des savoir-faire mobilisés selon les questions, les matériaux et les conditions d’expérience.",
+        "en": "Expertise adapted to the questions, materials and experimental conditions."
+      }
+    },
+
+    "instruments": {
+      "kicker": {
+        "fr": "Parc instrumental",
+        "en": "Experimental facilities"
+      },
+      "title": {
+        "fr": "Des dispositifs développés autour des besoins scientifiques.",
+        "en": "Experimental setups developed around scientific needs."
+      },
+      "intro": {
+        "fr": "Découvrez les instruments, leurs possibilités et leurs applications.",
+        "en": "Explore the instruments, their capabilities and applications."
+      }
+    },
+
+    "tools": {
+      "kicker": {
+        "fr": "Outils numériques & méthodes",
+        "en": "Digital tools & methods"
+      },
+      "title": {
+        "fr": "Mesurer, automatiser, analyser et exploiter les données.",
+        "en": "Measure, automate, analyse and use data."
+      },
+      "intro": {
+        "fr": "Logiciels, acquisition, traitement d’images, automatisation et outils d’aide à l’analyse.",
+        "en": "Software, acquisition, image processing, automation and analytical tools."
+      }
+    },
+
+    "training": {
+      "kicker": {
+        "fr": "Formation & transmission",
+        "en": "Training & knowledge sharing"
+      },
+      "title": {
+        "fr": "Partager les méthodes et accompagner les compétences.",
+        "en": "Sharing methods and developing expertise."
+      },
+      "intro": {
+        "fr": "Formation aux instruments, aux protocoles et aux méthodes expérimentales.",
+        "en": "Training in instruments, protocols and experimental methods."
+      }
+    },
+
+    "process": {
+      "kicker": {
+        "fr": "Démarche expérimentale",
+        "en": "Experimental approach"
+      },
+      "title": {
+        "fr": "Une démarche construite avec les équipes scientifiques.",
+        "en": "An approach developed with research teams."
+      },
+      "intro": {
+        "fr": "De la compréhension du besoin à la mise en œuvre expérimentale.",
+        "en": "From understanding the need to experimental implementation."
+      },
+      "steps": [
+        {
+          "number": {
+            "fr": "01 / ÉCHANGER",
+            "en": "01 / DISCUSS"
+          },
+          "title": {
+            "fr": "Comprendre le besoin",
+            "en": "Understand the need"
+          },
+          "text": {
+            "fr": "Préciser la question scientifique, les grandeurs à mesurer et les contraintes expérimentales.",
+            "en": "Clarify the scientific question, quantities to measure and experimental constraints."
+          }
+        },
+        {
+          "number": {
+            "fr": "02 / DÉVELOPPER",
+            "en": "02 / DEVELOP"
+          },
+          "title": {
+            "fr": "Adapter les moyens",
+            "en": "Adapt the facilities"
+          },
+          "text": {
+            "fr": "Définir un protocole, choisir ou mettre en place le dispositif approprié.",
+            "en": "Define a protocol and select or implement the appropriate setup."
+          }
+        },
+        {
+          "number": {
+            "fr": "03 / EXPLOITER",
+            "en": "03 / IMPLEMENT"
+          },
+          "title": {
+            "fr": "Caractériser et progresser",
+            "en": "Characterise and improve"
+          },
+          "text": {
+            "fr": "Réaliser les mesures et faire évoluer le dispositif selon les résultats.",
+            "en": "Carry out measurements and refine the setup in light of the results."
+          }
+        }
+      ]
+    },
+
+    "news": {
+      "kicker": {
+        "fr": "Actualités",
+        "en": "News"
+      },
+      "title": {
+        "fr": "La plateforme en mouvement.",
+        "en": "The platform in action."
+      },
+      "intro": {
+        "fr": "Projets, développements instrumentaux, collaborations et vie scientifique.",
+        "en": "Projects, instrument development, collaborations and scientific life."
+      }
+    },
+
+    "contact": {
+      "kicker": {
+        "fr": "Contact & collaboration",
+        "en": "Contact & collaboration"
+      },
+      "title": {
+        "fr": "Vous avez une question expérimentale ?",
+        "en": "Have an experimental challenge?"
+      },
+      "text": {
+        "fr": "Présentez votre projet, votre besoin de mesure ou une idée de développement. Nous pourrons échanger sur les possibilités offertes par la plateforme.",
+        "en": "Tell us about your project, measurement needs or development idea. We can discuss the possibilities offered by the platform."
+      },
+      "details": {
+        "fr": "Laboratoire Matière et Systèmes Complexes · UMR 7057 · Université Paris Cité / CNRS",
+        "en": "Matter and Complex Systems Laboratory · UMR 7057 · Université Paris Cité / CNRS"
+      }
+    }
+  },
+
+  "backgrounds": {
+    "platform": {
+      "image": "images/rpc-laboratoire.jpg",
+      "opacity": 0.05,
+      "overlay": "rgba(251,252,250,.94)"
+    },
+    "expertise": {
+      "image": "images/microbilles.jpg",
+      "opacity": 0.055,
+      "overlay": "rgba(248,251,249,.94)"
+    },
+    "instruments": {
+      "image": "images/faraday.webp",
+      "opacity": 0.06,
+      "overlay": "rgba(238,245,243,.94)"
+    },
+    "tools": {
+      "image": "images/texturometre.jpg",
+      "opacity": 0.045,
+      "overlay": "rgba(251,252,250,.95)"
+    },
+    "training": {
+      "image": "images/rpc-laboratoire.jpg",
+      "opacity": 0.045,
+      "overlay": "rgba(248,251,249,.95)"
+    },
+    "process": {
+      "image": "images/microbilles.jpg",
+      "opacity": 0.04,
+      "overlay": "rgba(239,246,243,.95)"
+    },
+    "news": {
+      "image": "images/faraday.webp",
+      "opacity": 0.035,
+      "overlay": "rgba(251,252,250,.95)"
+    },
+    "contact": {
+      "image": "images/rpc-laboratoire.jpg",
+      "opacity": 0.045,
+      "overlay": "rgba(239,246,243,.95)"
+    }
+  },
+
+  "expertises": [
+    {
+      "id": "rheology",
+      "category": {
+        "fr": "Physique",
+        "en": "Physics"
+      },
+      "title": {
+        "fr": "Rhéologie",
+        "en": "Rheology"
+      },
+      "description": {
+        "fr": "Étude des comportements mécaniques, des écoulements et des réponses des matériaux complexes.",
+        "en": "Study of mechanical behaviour, flows and the responses of complex materials."
+      },
+      "image": "images/microbilles.jpg"
+    },
+    {
+      "id": "chemistry",
+      "category": {
+        "fr": "Chimie",
+        "en": "Chemistry"
+      },
+      "title": {
+        "fr": "Physico-chimie",
+        "en": "Physical chemistry"
+      },
+      "description": {
+        "fr": "Comprendre les interactions, transformations et propriétés des systèmes étudiés.",
+        "en": "Understanding interactions, transformations and properties of the systems under study."
+      },
+      "image": "images/rpc-laboratoire.jpg"
+    },
+    {
+      "id": "engineering",
+      "category": {
+        "fr": "Méthodes",
+        "en": "Methods"
+      },
+      "title": {
+        "fr": "Ingénierie expérimentale",
+        "en": "Experimental engineering"
+      },
+      "description": {
+        "fr": "Mise en place, adaptation et évolution de dispositifs en réponse aux besoins scientifiques.",
+        "en": "Implementation, adaptation and development of experimental setups in response to scientific needs."
+      },
+      "image": "images/faraday.webp"
+    },
+    {
+      "id": "softmatter",
+      "category": {
+        "fr": "Matériaux",
+        "en": "Materials"
+      },
+      "title": {
+        "fr": "Matière molle",
+        "en": "Soft matter"
+      },
+      "description": {
+        "fr": "Approches expérimentales dédiées aux systèmes complexes et aux matériaux mous.",
+        "en": "Experimental approaches dedicated to complex systems and soft materials."
+      },
+      "image": "images/texturometre.jpg"
+    }
+  ],
+
+  "instruments": [
+    {
+      "id": "faraday",
+      "category": {
+        "fr": "Agitation magnétique",
+        "en": "Magnetic stirring"
+      },
+      "title": {
+        "fr": "Table Faraday",
+        "en": "Faraday Table"
+      },
+      "description": {
+        "fr": "Système multi-positions d’agitation magnétique pour conduire plusieurs expériences en parallèle.",
+        "en": "A multi-position magnetic stirring system for running several experiments in parallel."
+      },
+      "image": "images/faraday.webp",
+      "modal": true,
+      "modalIntro": {
+        "fr": "Un système d’agitation magnétique multi-positions destiné à adapter les conditions d’agitation aux protocoles expérimentaux.",
+        "en": "A multi-position magnetic stirring system designed to adapt stirring conditions to experimental protocols."
+      },
+      "features": [
+        {
+          "fr": "Configuration actuelle : 4 positions d’agitation.",
+          "en": "Current configuration: 4 stirring positions."
+        },
+        {
+          "fr": "Adaptation à différents contenants, de quelques millilitres à 2 litres.",
+          "en": "Accommodates vessels from a few millilitres up to 2 litres."
+        },
+        {
+          "fr": "Pilotage de la vitesse d’agitation et profils de fonctionnement.",
+          "en": "Stirring speed control and operating profiles."
+        }
+      ],
+      "uses": {
+        "fr": "Préparation et maintien en agitation d’échantillons pour des protocoles de physico-chimie et de rhéophysique.",
+        "en": "Sample preparation and controlled stirring for physical chemistry and rheophysics protocols."
+      },
+      "status": {
+        "fr": "Moyen en cours de finalisation.",
+        "en": "Currently being finalised."
+      }
+    },
+    {
+      "id": "microbeads",
+      "category": {
+        "fr": "Imagerie & analyse",
+        "en": "Imaging & analysis"
+      },
+      "title": {
+        "fr": "Banc µBilles",
+        "en": "µBeads Imaging Bench"
+      },
+      "description": {
+        "fr": "Dispositif de visualisation et de caractérisation optique de populations de microbilles.",
+        "en": "Optical imaging and characterisation setup for microbead populations."
+      },
+      "image": "images/microbilles.jpg",
+      "modal": true,
+      "modalIntro": {
+        "fr": "Un banc optique conçu pour observer des populations de microbilles et extraire des informations morphologiques à partir des images.",
+        "en": "An optical imaging setup designed to observe microbead populations and extract morphological information from images."
+      },
+      "features": [
+        {
+          "fr": "Observation statique et dynamique.",
+          "en": "Static and dynamic observation."
+        },
+        {
+          "fr": "Acquisition d’images avec éclairage adapté.",
+          "en": "Image acquisition with adapted illumination."
+        },
+        {
+          "fr": "Analyse de la taille, de la morphologie et du nombre de billes.",
+          "en": "Analysis of bead size, morphology and count."
+        }
+      ],
+      "uses": {
+        "fr": "Visualisation, caractérisation et suivi de populations de microbilles.",
+        "en": "Visualisation, characterisation and monitoring of microbead populations."
+      },
+      "status": {
+        "fr": "Banc en cours de développement et d’intégration.",
+        "en": "Setup under development and integration."
+      }
+    },
+    {
+      "id": "texturometer",
+      "category": {
+        "fr": "Caractérisation mécanique",
+        "en": "Mechanical characterisation"
+      },
+      "title": {
+        "fr": "Texturomètre",
+        "en": "Texturometer"
+      },
+      "description": {
+        "fr": "Moyen expérimental dédié à l’étude des propriétés mécaniques et à la caractérisation de matériaux.",
+        "en": "Experimental facility dedicated to mechanical properties and material characterisation."
+      },
+      "image": "images/texturometre.jpg",
+      "modal": true,
+      "modalIntro": {
+        "fr": "Un dispositif destiné à étudier les propriétés mécaniques de matériaux et d’échantillons.",
+        "en": "A setup designed to investigate the mechanical properties of materials and samples."
+      },
+      "features": [
+        {
+          "fr": "Instrumentation dédiée à la mesure et à l’acquisition.",
+          "en": "Dedicated instrumentation for measurement and acquisition."
+        },
+        {
+          "fr": "Développement adapté aux besoins des projets.",
+          "en": "Development tailored to project requirements."
+        }
+      ],
+      "uses": {
+        "fr": "Étude du comportement mécanique et comparaison de réponses de matériaux ou formulations.",
+        "en": "Investigation of mechanical behaviour and comparison of material or formulation responses."
+      },
+      "status": {
+        "fr": "Caractéristiques à compléter après validation.",
+        "en": "Specifications to be completed after validation."
+      }
+    }
+  ],
+
+  "tools": [
+    {
+      "id": "image-analysis",
+      "category": {
+        "fr": "Traitement d’images",
+        "en": "Image processing"
+      },
+      "title": {
+        "fr": "Analyse d’images",
+        "en": "Image analysis"
+      },
+      "description": {
+        "fr": "Outils de traitement et d’exploitation d’images pour la caractérisation expérimentale.",
+        "en": "Image processing and analysis tools for experimental characterisation."
+      },
+      "image": "images/microbilles.jpg"
+    },
+    {
+      "id": "automation",
+      "category": {
+        "fr": "Pilotage",
+        "en": "Control"
+      },
+      "title": {
+        "fr": "Automatisation & asservissement",
+        "en": "Automation & control"
+      },
+      "description": {
+        "fr": "Pilotage des dispositifs, acquisition et contrôle des conditions expérimentales.",
+        "en": "Device control, data acquisition and monitoring of experimental conditions."
+      },
+      "image": "images/faraday.webp"
+    },
+    {
+      "id": "ai-data",
+      "category": {
+        "fr": "Données",
+        "en": "Data"
+      },
+      "title": {
+        "fr": "IA & analyse des données",
+        "en": "AI & data analysis"
+      },
+      "description": {
+        "fr": "Outils d’assistance à l’analyse, traitement de données et méthodes numériques.",
+        "en": "Assisted analysis, data processing and numerical methods."
+      },
+      "image": "images/texturometre.jpg"
+    }
+  ],
+
+  "training": [
+    {
+      "id": "instrument-training",
+      "category": {
+        "fr": "Prise en main",
+        "en": "Getting started"
+      },
+      "title": {
+        "fr": "Formation aux instruments",
+        "en": "Instrument training"
+      },
+      "description": {
+        "fr": "Accompagnement à l’utilisation des moyens expérimentaux et à la compréhension de leurs conditions de fonctionnement.",
+        "en": "Support in using experimental facilities and understanding their operating conditions."
+      },
+      "image": "images/faraday.webp"
+    },
+    {
+      "id": "protocols",
+      "category": {
+        "fr": "Méthodes",
+        "en": "Methods"
+      },
+      "title": {
+        "fr": "Protocoles expérimentaux",
+        "en": "Experimental protocols"
+      },
+      "description": {
+        "fr": "Transmission des méthodes, des bonnes pratiques et des paramètres expérimentaux.",
+        "en": "Sharing methods, good practices and experimental parameters."
+      },
+      "image": "images/rpc-laboratoire.jpg"
+    }
+  ],
+
+  "news": [
+    {
+      "meta": {
+        "fr": "Développement · Instrumentation",
+        "en": "Development · Instrumentation"
+      },
+      "title": {
+        "fr": "Des dispositifs construits autour des besoins scientifiques",
+        "en": "Setups shaped around scientific needs"
+      },
+      "text": {
+        "fr": "Découvrez les développements expérimentaux et les solutions instrumentales mises en place au sein de la plateforme.",
+        "en": "Discover experimental developments and instrumentation solutions implemented by the platform."
+      },
+      "url": "https://msc.u-paris.fr/toute-lactualite/"
+    },
+    {
+      "meta": {
+        "fr": "Recherche · Collaboration",
+        "en": "Research · Collaboration"
+      },
+      "title": {
+        "fr": "Des compétences partagées",
+        "en": "Sharing expertise"
+      },
+      "text": {
+        "fr": "La plateforme accompagne les équipes du laboratoire et développe des collaborations scientifiques et techniques.",
+        "en": "The platform supports laboratory teams and develops scientific and technical collaborations."
+      },
+      "url": "https://msc.u-paris.fr/"
+    },
+    {
+      "meta": {
+        "fr": "Vie de la plateforme",
+        "en": "Platform life"
+      },
+      "title": {
+        "fr": "Actualités et événements scientifiques",
+        "en": "Scientific news and events"
+      },
+      "text": {
+        "fr": "Retrouvez les actualités du laboratoire MSC, les projets et les rendez-vous scientifiques.",
+        "en": "Follow MSC laboratory news, projects and scientific events."
+      },
+      "url": "https://msc.u-paris.fr/toute-lactualite/"
+    }
+  ]
+}

@@ -1,0 +1,855 @@
+
+  {
+    "expertises": [
+      {
+        "id": "engineering",
+        "number": "01 /",
+        "category": {
+          "fr": "Développement",
+          "en": "Development"
+        },
+        "title": {
+          "fr": "Ingénierie expérimentale",
+          "en": "Experimental engineering"
+        },
+        "short": {
+          "fr": "Développement et adaptation de dispositifs expérimentaux en lien avec les besoins des projets scientifiques.",
+          "en": "Development and adaptation of experimental devices to meet scientific project requirements."
+        },
+        "description": {
+          "fr": "Une démarche intégrée qui part de la problématique scientifique pour aboutir à un dispositif expérimental adapté. Elle associe analyse du besoin, définition des solutions techniques, intégration et validation.",
+          "en": "An integrated approach starting from the scientific question and leading to a suitable experimental device. It combines requirements analysis, technical solutions, integration and validation."
+        },
+        "features": {
+          "fr": [
+            "Analyse du besoin scientifique",
+            "Définition de l'architecture expérimentale",
+            "Développement et intégration",
+            "Validation des dispositifs"
+          ],
+          "en": [
+            "Scientific requirements analysis",
+            "Experimental architecture",
+            "Development and integration",
+            "Device validation"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Projets de recherche",
+            "Développements instrumentaux",
+            "Collaborations scientifiques"
+          ],
+          "en": [
+            "Research projects",
+            "Instrument development",
+            "Scientific collaborations"
+          ]
+        }
+      },
+      {
+        "id": "measurement",
+        "number": "02 /",
+        "category": {
+          "fr": "Instrumentation",
+          "en": "Instrumentation"
+        },
+        "title": {
+          "fr": "Instrumentation & mesure",
+          "en": "Instrumentation & measurement"
+        },
+        "short": {
+          "fr": "Capteurs, acquisition, contrôle, automatisation et intégration de systèmes de mesure.",
+          "en": "Sensors, data acquisition, control, automation and measurement system integration."
+        },
+        "description": {
+          "fr": "Développement de chaînes de mesure associant capteurs, électronique, systèmes de contrôle et acquisition de données pour maîtriser les conditions expérimentales.",
+          "en": "Development of measurement systems combining sensors, electronics, control systems and data acquisition to manage experimental conditions."
+        },
+        "features": {
+          "fr": [
+            "Capteurs et conditionnement",
+            "Électronique et acquisition",
+            "Automatisation et asservissement",
+            "Contrôle des paramètres expérimentaux"
+          ],
+          "en": [
+            "Sensors and signal conditioning",
+            "Electronics and data acquisition",
+            "Automation and control",
+            "Experimental parameter control"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Mesures physiques",
+            "Suivi de paramètres expérimentaux",
+            "Pilotage de dispositifs"
+          ],
+          "en": [
+            "Physical measurements",
+            "Experimental monitoring",
+            "Device control"
+          ]
+        }
+      },
+      {
+        "id": "characterization",
+        "number": "03 /",
+        "category": {
+          "fr": "Caractérisation",
+          "en": "Characterization"
+        },
+        "title": {
+          "fr": "Caractérisation physico-chimique",
+          "en": "Physicochemical characterization"
+        },
+        "short": {
+          "fr": "Développement de méthodes et de dispositifs pour caractériser les propriétés des matériaux et des systèmes étudiés.",
+          "en": "Development of methods and devices to characterize the properties of materials and systems under investigation."
+        },
+        "description": {
+          "fr": "Mise en œuvre de protocoles expérimentaux permettant d'étudier les propriétés physiques, mécaniques et physico-chimiques des matériaux, fluides et systèmes complexes.",
+          "en": "Implementation of experimental protocols to investigate the physical, mechanical and physicochemical properties of materials, fluids and complex systems."
+        },
+        "features": {
+          "fr": [
+            "Mesures physiques et mécaniques",
+            "Étude des propriétés des matériaux",
+            "Développement de protocoles",
+            "Suivi des évolutions expérimentales"
+          ],
+          "en": [
+            "Physical and mechanical measurements",
+            "Material properties investigation",
+            "Protocol development",
+            "Experimental monitoring"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Matériaux et fluides complexes",
+            "Suspensions et émulsions",
+            "Hydrogels et systèmes mous",
+            "Études rhéophysiques"
+          ],
+          "en": [
+            "Complex materials and fluids",
+            "Suspensions and emulsions",
+            "Hydrogels and soft matter",
+            "Rheophysical studies"
+          ]
+        }
+      },
+      {
+        "id": "imaging",
+        "number": "04 /",
+        "category": {
+          "fr": "Imagerie",
+          "en": "Imaging"
+        },
+        "title": {
+          "fr": "Imagerie & visualisation",
+          "en": "Imaging & visualization"
+        },
+        "short": {
+          "fr": "Développement de solutions optiques et numériques pour observer, visualiser et analyser les phénomènes expérimentaux.",
+          "en": "Development of optical and digital solutions to observe, visualize and analyze experimental phenomena."
+        },
+        "description": {
+          "fr": "Intégration de systèmes d'imagerie, d'éclairage et de visualisation adaptés aux contraintes expérimentales. Les dispositifs permettent l'observation de phénomènes statiques ou dynamiques et l'exploitation des images acquises.",
+          "en": "Integration of imaging, lighting and visualization systems adapted to experimental constraints. These devices enable the observation of static or dynamic phenomena and the processing of acquired images."
+        },
+        "features": {
+          "fr": [
+            "Systèmes optiques et éclairage",
+            "Caméras et acquisition d'images",
+            "Visualisation statique et dynamique",
+            "Traitement et analyse d'images"
+          ],
+          "en": [
+            "Optical systems and lighting",
+            "Cameras and image acquisition",
+            "Static and dynamic visualization",
+            "Image processing and analysis"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Observation de structures",
+            "Suivi de phénomènes dynamiques",
+            "Cartographie expérimentale",
+            "Analyse morphologique"
+          ],
+          "en": [
+            "Structure observation",
+            "Dynamic phenomena monitoring",
+            "Experimental mapping",
+            "Morphological analysis"
+          ]
+        }
+      },
+      {
+        "id": "technical",
+        "number": "05 /",
+        "category": {
+          "fr": "Environnement expérimental",
+          "en": "Experimental environment"
+        },
+        "title": {
+          "fr": "Maîtrise des conditions expérimentales",
+          "en": "Experimental environment control"
+        },
+        "short": {
+          "fr": "Conception et adaptation des environnements de travail pour garantir la maîtrise et la reproductibilité des expériences.",
+          "en": "Design and adaptation of experimental environments to ensure control and reproducibility."
+        },
+        "description": {
+          "fr": "La maîtrise d'une expérience repose aussi sur son environnement : géométrie, température, agitation, vibrations, conditions d'éclairage, interfaces et contraintes mécaniques. Ces paramètres sont intégrés dès le développement des dispositifs.",
+          "en": "Experimental control also depends on the surrounding environment: geometry, temperature, stirring, vibrations, lighting conditions, interfaces and mechanical constraints. These parameters are considered throughout device development."
+        },
+        "features": {
+          "fr": [
+            "Aménagement des environnements expérimentaux",
+            "Contrôle des paramètres physiques",
+            "Intégration mécanique et fonctionnelle",
+            "Reproductibilité des conditions"
+          ],
+          "en": [
+            "Experimental environment setup",
+            "Physical parameter control",
+            "Mechanical and functional integration",
+            "Reproducibility of conditions"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Bancs expérimentaux spécifiques",
+            "Environnements instrumentés",
+            "Expériences multi-paramètres",
+            "Protocoles reproductibles"
+          ],
+          "en": [
+            "Dedicated experimental benches",
+            "Instrumented environments",
+            "Multi-parameter experiments",
+            "Reproducible protocols"
+          ]
+        }
+      },
+      {
+        "id": "projects",
+        "number": "06 /",
+        "category": {
+          "fr": "Projets & transfert",
+          "en": "Projects & technology transfer"
+        },
+        "title": {
+          "fr": "Ingénierie de projets & valorisation",
+          "en": "Project engineering & technology transfer"
+        },
+        "short": {
+          "fr": "Accompagnement technique des projets scientifiques, partenariats et développements valorisables.",
+          "en": "Technical support for scientific projects, partnerships and developments with transfer potential."
+        },
+        "description": {
+          "fr": "Accompagnement des projets depuis l'analyse du besoin jusqu'à la réalisation et la mise en œuvre des solutions. Cette démarche peut intégrer la coordination technique, les partenariats industriels, la valorisation et le transfert technologique.",
+          "en": "Support throughout projects, from requirements analysis to the implementation of solutions. This approach may include technical coordination, industrial partnerships, technology valorization and transfer."
+        },
+        "features": {
+          "fr": [
+            "Analyse et formalisation des besoins",
+            "Coordination technique des projets",
+            "Partenariats scientifiques et industriels",
+            "Valorisation et transfert technologique"
+          ],
+          "en": [
+            "Requirements analysis and definition",
+            "Technical project coordination",
+            "Scientific and industrial partnerships",
+            "Technology valorization and transfer"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Projets de recherche collaboratifs",
+            "Contrats industriels",
+            "Développements innovants",
+            "Transfert et valorisation"
+          ],
+          "en": [
+            "Collaborative research projects",
+            "Industrial contracts",
+            "Innovative developments",
+            "Technology transfer and valorization"
+          ]
+        }
+      }
+    ],
+    "instruments": [
+      {
+        "id": "faraday",
+        "image": "images/faraday.webp",
+        "category": {
+          "fr": "Agitation magnétique",
+          "en": "Magnetic stirring"
+        },
+        "title": {
+          "fr": "Table Faraday",
+          "en": "Faraday table"
+        },
+        "short": {
+          "fr": "Dispositif multi-postes pour le contrôle de l'agitation et le suivi de systèmes expérimentaux.",
+          "en": "Multi-position system for stirring control and monitoring of experimental systems."
+        },
+        "description": {
+          "fr": "La table Faraday est un dispositif expérimental multi-postes destiné à contrôler l'agitation magnétique de plusieurs systèmes en parallèle. L'ensemble est conçu pour accueillir différents contenants et permettre le suivi des paramètres expérimentaux.",
+          "en": "The Faraday table is a multi-position experimental device designed to control magnetic stirring in several systems in parallel. It accommodates different containers and allows experimental parameters to be monitored."
+        },
+        "features": {
+          "fr": [
+            "4 postes d'agitation",
+            "Contenants de quelques mL à 2 L",
+            "Agitation magnétique contrôlée",
+            "Écran tactile prévu",
+            "Architecture évolutive"
+          ],
+          "en": [
+            "4 stirring positions",
+            "Containers from a few mL to 2 L",
+            "Controlled magnetic stirring",
+            "Touchscreen planned",
+            "Scalable architecture"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Préparation d'échantillons",
+            "Agitation en parallèle",
+            "Suivi de systèmes expérimentaux"
+          ],
+          "en": [
+            "Sample preparation",
+            "Parallel stirring",
+            "Experimental system monitoring"
+          ]
+        },
+        "note": {
+          "fr": "Dispositif en cours de finalisation.",
+          "en": "Device currently being finalised."
+        }
+      },
+      {
+        "id": "microbilles",
+        "image": "images/microbilles.webp",
+        "category": {
+          "fr": "Imagerie & analyse",
+          "en": "Imaging & analysis"
+        },
+        "title": {
+          "fr": "Banc de visualisation des µBilles",
+          "en": "Microbead visualization bench"
+        },
+        "short": {
+          "fr": "Dispositif optique pour l'observation, la détection et la caractérisation de microbilles.",
+          "en": "Optical system for microbead observation, detection and characterization."
+        },
+        "description": {
+          "fr": "Banc expérimental dédié à la visualisation statique et dynamique de microbilles. L'acquisition d'images et leur traitement permettent de déterminer la taille, la morphologie et la répartition des particules, avec une possibilité de cartographie de zones étendues.",
+          "en": "Experimental bench dedicated to static and dynamic microbead visualization. Image acquisition and processing are used to determine particle size, morphology and distribution, with the possibility of mapping larger areas."
+        },
+        "features": {
+          "fr": [
+            "Visualisation statique et dynamique",
+            "Acquisition optique",
+            "Détection et segmentation des particules",
+            "Mesure de taille et de morphologie",
+            "Cartographie et export des résultats"
+          ],
+          "en": [
+            "Static and dynamic visualization",
+            "Optical acquisition",
+            "Particle detection and segmentation",
+            "Size and morphology measurement",
+            "Mapping and results export"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Caractérisation de microbilles",
+            "Analyse de populations de particules",
+            "Suivi de systèmes dispersés",
+            "Cartographie d'échantillons"
+          ],
+          "en": [
+            "Microbead characterization",
+            "Particle population analysis",
+            "Dispersed system monitoring",
+            "Sample mapping"
+          ]
+        },
+        "note": {
+          "fr": "Banc de visualisation en développement.",
+          "en": "Visualization bench under development."
+        }
+      },
+      {
+        "id": "texturometre",
+        "image": "images/texturometre.webp",
+        "category": {
+          "fr": "Mesures mécaniques",
+          "en": "Mechanical measurements"
+        },
+        "title": {
+          "fr": "Texturomètre expérimental",
+          "en": "Experimental texturometer"
+        },
+        "short": {
+          "fr": "Dispositif instrumenté pour l'étude du comportement mécanique et de la texture des matériaux.",
+          "en": "Instrumented device for investigating the mechanical behavior and texture of materials."
+        },
+        "description": {
+          "fr": "Dispositif de mesure destiné à caractériser le comportement mécanique de matériaux et de systèmes mous. Il associe un système de déplacement contrôlé, une mesure d'effort et des moyens de visualisation pour suivre les phénomènes au cours de l'essai.",
+          "en": "Measurement device designed to characterize the mechanical behavior of materials and soft systems. It combines controlled displacement, force measurement and visualization to monitor phenomena during testing."
+        },
+        "features": {
+          "fr": [
+            "Déplacement motorisé",
+            "Mesure d'effort",
+            "Acquisition synchronisée",
+            "Visualisation pendant l'essai",
+            "Exploitation des courbes de mesure"
+          ],
+          "en": [
+            "Motorized displacement",
+            "Force measurement",
+            "Synchronized acquisition",
+            "Visualization during testing",
+            "Measurement curve analysis"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Essais de compression",
+            "Caractérisation d'hydrogels",
+            "Étude de matériaux mous",
+            "Mesures mécaniques comparatives"
+          ],
+          "en": [
+            "Compression testing",
+            "Hydrogel characterization",
+            "Soft material investigation",
+            "Comparative mechanical measurements"
+          ]
+        },
+        "note": {
+          "fr": "Dispositif en développement.",
+          "en": "Device under development."
+        }
+      },
+      {
+        "id": "TOTO",
+        "image": "images/texturometre.webp",
+        "category": {
+          "fr": "Mesures mécaniques",
+          "en": "Mechanical measurements"
+        },
+        "title": {
+          "fr": "TOTO FRANCAIS",
+          "en": "TOTO ENGLISH"
+        },
+        "short": {
+          "fr": "Dispositif instrumenté pour l'étude du comportement mécanique et de la texture des matériaux.",
+          "en": "Instrumented device for investigating the mechanical behavior and texture of materials."
+        },
+        "description": {
+          "fr": "Dispositif de mesure destiné à caractériser le comportement mécanique de matériaux et de systèmes mous. Il associe un système de déplacement contrôlé, une mesure d'effort et des moyens de visualisation pour suivre les phénomènes au cours de l'essai.",
+          "en": "Measurement device designed to characterize the mechanical behavior of materials and soft systems. It combines controlled displacement, force measurement and visualization to monitor phenomena during testing."
+        },
+        "features": {
+          "fr": [
+            "Déplacement motorisé",
+            "Mesure d'effort",
+            "Acquisition synchronisée",
+            "Visualisation pendant l'essai",
+            "Exploitation des courbes de mesure"
+          ],
+          "en": [
+            "Motorized displacement",
+            "Force measurement",
+            "Synchronized acquisition",
+            "Visualization during testing",
+            "Measurement curve analysis"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Essais de compression",
+            "Caractérisation d'hydrogels",
+            "Étude de matériaux mous",
+            "Mesures mécaniques comparatives"
+          ],
+          "en": [
+            "Compression testing",
+            "Hydrogel characterization",
+            "Soft material investigation",
+            "Comparative mechanical measurements"
+          ]
+        },
+        "note": {
+          "fr": "Non disposnible",
+          "en": "Not availbale"
+        }
+      },
+      {
+        "id": "TOTO",
+        "image": "images/texturometre.webp",
+        "category": {
+          "fr": "Mesures mécaniques",
+          "en": "Mechanical measurements"
+        },
+        "title": {
+          "fr": "TOTO FRANCAIS",
+          "en": "TOTO ENGLISH"
+        },
+        "short": {
+          "fr": "Dispositif instrumenté pour l'étude du comportement mécanique et de la texture des matériaux.",
+          "en": "Instrumented device for investigating the mechanical behavior and texture of materials."
+        },
+        "description": {
+          "fr": "Dispositif de mesure destiné à caractériser le comportement mécanique de matériaux et de systèmes mous. Il associe un système de déplacement contrôlé, une mesure d'effort et des moyens de visualisation pour suivre les phénomènes au cours de l'essai.",
+          "en": "Measurement device designed to characterize the mechanical behavior of materials and soft systems. It combines controlled displacement, force measurement and visualization to monitor phenomena during testing."
+        },
+        "features": {
+          "fr": [
+            "Déplacement motorisé",
+            "Mesure d'effort",
+            "Acquisition synchronisée",
+            "Visualisation pendant l'essai",
+            "Exploitation des courbes de mesure"
+          ],
+          "en": [
+            "Motorized displacement",
+            "Force measurement",
+            "Synchronized acquisition",
+            "Visualization during testing",
+            "Measurement curve analysis"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Essais de compression",
+            "Caractérisation d'hydrogels",
+            "Étude de matériaux mous",
+            "Mesures mécaniques comparatives"
+          ],
+          "en": [
+            "Compression testing",
+            "Hydrogel characterization",
+            "Soft material investigation",
+            "Comparative mechanical measurements"
+          ]
+        },
+        "note": {
+          "fr": "Non disposnible",
+          "en": "Not availbale"
+        }
+      }
+    ],
+    "tools": [
+      {
+        "id": "acquisition",
+        "image": "images/texturometre.webp",
+        "category": {
+          "fr": "Instrumentation numérique",
+          "en": "Digital instrumentation"
+        },
+        "title": {
+          "fr": "Acquisition & pilotage",
+          "en": "Data acquisition & control"
+        },
+        "short": {
+          "fr": "Solutions matérielles et logicielles pour acquérir les données et piloter les dispositifs expérimentaux.",
+          "en": "Hardware and software solutions for data acquisition and experimental device control."
+        },
+        "description": {
+          "fr": "Développement de systèmes d'acquisition et de pilotage adaptés aux expériences. Les architectures associent microcontrôleurs, ordinateurs embarqués, interfaces de commande et communication avec les instruments.",
+          "en": "Development of acquisition and control systems adapted to experimental work. Architectures combine microcontrollers, embedded computers, control interfaces and instrument communication."
+        },
+        "features": {
+          "fr": [
+            "Acquisition de données",
+            "Pilotage de moteurs et d'actionneurs",
+            "Interfaces de contrôle",
+            "Communication entre instruments"
+          ],
+          "en": [
+            "Data acquisition",
+            "Motor and actuator control",
+            "Control interfaces",
+            "Instrument communication"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Bancs automatisés",
+            "Systèmes embarqués",
+            "Expériences instrumentées"
+          ],
+          "en": [
+            "Automated experimental benches",
+            "Embedded systems",
+            "Instrumented experiments"
+          ]
+        }
+      },
+      {
+        "id": "imageanalysis",
+        "image": "images/texturometre.webp",
+        "category": {
+          "fr": "Traitement numérique",
+          "en": "Digital processing"
+        },
+        "title": {
+          "fr": "Traitement & analyse d'images",
+          "en": "Image processing & analysis"
+        },
+        "short": {
+          "fr": "Outils de traitement d'images pour extraire des informations quantitatives des observations expérimentales.",
+          "en": "Image processing tools to extract quantitative information from experimental observations."
+        },
+        "description": {
+          "fr": "Développement de chaînes de traitement adaptées aux images scientifiques : prétraitement, segmentation, détection, mesures géométriques et analyse des résultats.",
+          "en": "Development of processing workflows for scientific images: preprocessing, segmentation, detection, geometric measurements and results analysis."
+        },
+        "features": {
+          "fr": [
+            "Prétraitement des images",
+            "Segmentation et détection",
+            "Mesures et caractérisation",
+            "Visualisation des résultats"
+          ],
+          "en": [
+            "Image preprocessing",
+            "Segmentation and detection",
+            "Measurement and characterization",
+            "Results visualization"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Analyse de particules",
+            "Imagerie expérimentale",
+            "Suivi de phénomènes",
+            "Cartographie et statistiques"
+          ],
+          "en": [
+            "Particle analysis",
+            "Experimental imaging",
+            "Phenomena monitoring",
+            "Mapping and statistics"
+          ]
+        }
+      },
+      {
+        "id": "data",
+        "image": "images/texturometre.webp",
+        "category": {
+          "fr": "Données scientifiques",
+          "en": "Scientific data"
+        },
+        "title": {
+          "fr": "Données & visualisation",
+          "en": "Data & visualization"
+        },
+        "short": {
+          "fr": "Organisation, traitement, exploitation et représentation des données expérimentales.",
+          "en": "Organization, processing, analysis and representation of experimental data."
+        },
+        "description": {
+          "fr": "Mise en place d'outils permettant de structurer les données issues des expériences, de faciliter leur exploitation et de produire des représentations adaptées à l'analyse scientifique.",
+          "en": "Implementation of tools to structure experimental data, facilitate analysis and produce representations suited to scientific interpretation."
+        },
+        "features": {
+          "fr": [
+            "Structuration des données",
+            "Traitement et calcul",
+            "Graphiques et visualisation",
+            "Export des résultats"
+          ],
+          "en": [
+            "Data structuring",
+            "Processing and computation",
+            "Charts and visualization",
+            "Results export"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Analyse de séries de mesures",
+            "Comparaison expérimentale",
+            "Exploitation de résultats",
+            "Traçabilité des expériences"
+          ],
+          "en": [
+            "Measurement series analysis",
+            "Experimental comparison",
+            "Results exploitation",
+            "Experimental traceability"
+          ]
+        }
+      },
+      {
+        "id": "automation",
+        "image": "images/texturometre.webp",
+        "category": {
+          "fr": "Automatisation",
+          "en": "Automation"
+        },
+        "title": {
+          "fr": "Automatisation & supervision",
+          "en": "Automation & supervision"
+        },
+        "short": {
+          "fr": "Développement de solutions pour automatiser les séquences expérimentales et superviser les équipements.",
+          "en": "Development of solutions to automate experimental sequences and supervise equipment."
+        },
+        "description": {
+          "fr": "Intégration de systèmes de commande, de communication et de supervision pour coordonner plusieurs équipements, contrôler les séquences expérimentales et faciliter le suivi des essais.",
+          "en": "Integration of control, communication and supervision systems to coordinate several devices, manage experimental sequences and facilitate experiment monitoring."
+        },
+        "features": {
+          "fr": [
+            "Séquences automatisées",
+            "Communication entre équipements",
+            "Supervision des paramètres",
+            "Interfaces de pilotage"
+          ],
+          "en": [
+            "Automated sequences",
+            "Equipment communication",
+            "Parameter supervision",
+            "Control interfaces"
+          ]
+        },
+        "applications": {
+          "fr": [
+            "Expériences multi-instruments",
+            "Pilotage à distance",
+            "Suivi en temps réel",
+            "Reproductibilité des protocoles"
+          ],
+          "en": [
+            "Multi-instrument experiments",
+            "Remote control",
+            "Real-time monitoring",
+            "Protocol reproducibility"
+          ]
+        }
+      }
+    ],
+    "training": [
+        {
+          "id": "training1",
+          "number": "01 /",
+           "image": "images/formation-polymeres.jpg",
+          "url": "https://cnrsformation.cnrs.fr/catalogue/formation/160/rheologie/1014/",
+          "category": {
+            "fr": "Caractérisation des matériaux",
+            "en": "Materials characterization"
+          },
+          "title": {
+            "fr": "Rhéologie",
+            "en": "Rheology"
+          },
+          "short": {
+            "fr": "Comprendre les comportements rhéologiques des fluides et des matériaux, choisir les méthodes de caractérisation adaptées et réaliser des mesures pertinentes.",
+            "en": "Understand the rheological behaviour of fluids and materials, select appropriate characterization methods and perform relevant measurements."
+          },
+          "description": {
+            "fr": "Cette formation aborde les fondements de la rhéologie, les principaux comportements des matériaux et les méthodes expérimentales permettant de les caractériser. Elle associe apports théoriques, séances pratiques et études de cas pour apprendre à choisir les outils de mesure adaptés, réaliser des essais rhéologiques et interpréter les résultats en lien avec la structure des matériaux.",
+            "en": "This training covers the fundamentals of rheology, the main material behaviours and the experimental methods used to characterize them. It combines theoretical presentations, practical sessions and case studies to help participants select suitable measurement tools, perform rheological tests and interpret results in relation to material structure."
+          },
+          "features": {
+            "fr": [
+              "Fondements de la rhéologie : viscosité et écoulement",
+              "Principaux comportements rhéologiques",
+              "Choix des outils et méthodes de mesure",
+              "Rhéométrie : écoulement, oscillation et relaxation",
+              "Mesures de texture : compression et élongation",
+              "Validité et interprétation des mesures",
+              "Comportement rhéologique des milieux dispersés",
+              "Applications aux fluides et matériaux industriels"
+            ],
+            "en": [
+              "Fundamentals of rheology: viscosity and flow",
+              "Main rheological behaviours",
+              "Selection of measurement tools and methods",
+              "Rheometry: flow, oscillation, relaxation and creep",
+              "Texture measurements: compression and elongation",
+              "Measurement validity and data interpretation",
+              "Rheological behaviour of dispersed systems",
+              "Applications to industrial fluids and materials"
+            ]
+          }
+        },
+        {
+          "id": "training2",
+          "number": "02 /",
+          "image": "images/formation-polymeres.jpg",
+          "url": "https://cnrsformation.cnrs.fr/catalogue/formation/92/physico-chimie-des-polymeres-et-proprietes-mecaniques/1015/",
+          "category": {
+            "fr": "Caractérisation des matériaux",
+            "en": "Materials characterization"
+          },
+          "title": {
+            "fr": "Physico-chimie des polymères et propriétés mécaniques",
+            "en": "Polymer physical chemistry and mechanical properties"
+          },
+          "short": {
+            "fr": "Comprendre la structure des polymères et caractériser leurs propriétés mécaniques, des faibles aux grandes déformations.",
+            "en": "Understand polymer structure and characterize their mechanical properties, from small to large deformations."
+          },
+          "description": {
+            "fr": "Cette formation aborde les notions fondamentales de physico-chimie des polymères, leur organisation macromoléculaire et leur structure. Elle permet d'étudier leurs propriétés mécaniques à petite et grande déformation, notamment les phénomènes de fluage, de relaxation, de viscoélasticité, de déformation plastique et de rupture. Les enseignements associent présentations théoriques, études de cas industriels et travaux pratiques de caractérisation.",
+            "en": "This training covers the fundamentals of polymer physical chemistry, macromolecular organization and structure. It explores their mechanical properties under small and large deformations, including creep, relaxation, viscoelasticity, plastic deformation and fracture. The programme combines theoretical presentations, industrial case studies and practical characterization sessions."
+          },
+          "features": {
+            "fr": [
+              "Notions fondamentales sur les macromolécules et les polymères",
+              "Organisation et masses macromoléculaires",
+              "Structure amorphe et semi-cristalline",
+              "Transition vitreuse et états physiques",
+              "Fluage, relaxation et viscoélasticité",
+              "Déformation plastique et écoulement visqueux",
+              "Essais de traction et phénomènes de rupture",
+              "Analyse mécanique dynamique"
+            ],
+            "en": [
+              "Fundamentals of macromolecules and polymers",
+              "Macromolecular organization and molecular weight",
+              "Amorphous and semi-crystalline structures",
+              "Glass transition and physical states",
+              "Creep, relaxation and viscoelasticity",
+              "Plastic deformation and viscous flow",
+              "Tensile testing and fracture phenomena",
+              "Dynamic mechanical analysis"
+            ]
+          },
+          "applications": {
+            "fr": [
+              "Caractérisation physico-chimique des polymères",
+              "Mesure des propriétés mécaniques",
+              "Études de cas issus de secteurs industriels",
+              "Travaux pratiques en petits groupes"
+            ],
+            "en": [
+              "Physicochemical characterization of polymers",
+              "Measurement of mechanical properties",
+              "Case studies from industrial sectors",
+              "Small-group practical sessions"
+            ]
+          }
+        }
+    ]
+  }
